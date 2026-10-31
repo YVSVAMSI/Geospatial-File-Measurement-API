@@ -2,7 +2,9 @@
 FROM python:3.11-slim
 
 # Install system-level GDAL/GEOS/PROJ dependencies required by geopandas & fiona.
+# build-essential provides gcc/g++ needed to compile fiona from source on ARM (Apple Silicon).
 RUN apt-get update && apt-get install -y --no-install-recommends \
+        build-essential \
         libgdal-dev \
         libgeos-dev \
         libproj-dev \
