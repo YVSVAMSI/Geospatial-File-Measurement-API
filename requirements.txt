@@ -1,11 +1,11 @@
-fastapi
-uvicorn
+fastapi==0.115.6
+uvicorn==0.32.1
 python-multipart
 geopandas
 fiona
 pyproj
 shapely
 aiofiles
-httpx
+httpx==0.27.2
 pytest
 pytest-asyncio
